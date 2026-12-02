@@ -1,6 +1,6 @@
 # Global Socket Relay
 
-[YOU ARE LIKELY WRONG HERE. YOU WANT TO GO TO https://www.github.com/notif77/gsocket.](https://github.com/notif77/gsocket.)
+[YOU ARE LIKELY WRONG HERE. YOU WANT TO GO TO https://www.github.com/notif77/gsocket](https://github.com/notif77/gsocket)
 
 This repository is the Global Socket Relay. There is rarely the need for you to run a Global Socket Relay. *YOU CAN RUN GSOCKET WITHOUT RUNNING A RELAY*.
 
